@@ -69,8 +69,8 @@ namespace ChaosFramework.Core
 
         public void AddOnDispose(System.Action action)
         {
-            if (alive)
-                (onDispose ?? (onDispose = new SysCol.HashSet<System.Action>())).Add(action);
+            AssertAlive();
+            (onDispose ?? (onDispose = new SysCol.HashSet<System.Action>())).Add(action);
         }
 
         public void RemoveOnDispose(System.Action action)
