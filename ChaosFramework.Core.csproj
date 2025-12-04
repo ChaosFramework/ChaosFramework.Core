@@ -15,12 +15,16 @@
   <!-- Configurations -->
   <Import Project="$(SolutionDir)submodules/ChaosPresets.Targets/Configurations.targets" />
 
-  <!-- References -->
-  <Import Project="$(SolutionDir)submodules/ChaosPresets.References/ProjectReferences/ChaosUtil.Debug.targets" />
-
+  <!-- Included Files -->
   <ItemGroup>
     <Compile Include="source/**/*.cs" />
   </ItemGroup>
+
+  <!-- References -->
+  <Import Project="$(SolutionDir)submodules/ChaosPresets.References/ProjectReferences/ChaosUtil.Debug.targets" />
+
+  <!-- Analyzers -->
+  <Import Project="$(SolutionDir)submodules/ChaosPresets.References/Analyzers/ChaosAnalyzers.CleanCode.targets" />
 
   <!-- Cleanup Task -->
   <Import Project="$(SolutionDir)submodules/ChaosPresets.References/BuildTasks/ChaosBuild.CodeFormatter.Tasks.ChangedProjectFiles.targets" />
