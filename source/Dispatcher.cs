@@ -27,7 +27,7 @@ namespace ChaosFramework.Core
             => threadDispatcher ?? (threadDispatcher = new Dispatcher());
 
         readonly SysCol.Queue<DispatchedTask> actionsToDispatch = new SysCol.Queue<DispatchedTask>();
-        readonly Thread createdFrom;
+        public readonly Thread createdFrom;
 
         protected Dispatcher()
         {
